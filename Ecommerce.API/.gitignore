@@ -1,0 +1,54 @@
+## Core dotnet bin and obj folders
+**/bin/
+**/obj/
+
+## Visual Studio OS hacks
+.vs/
+UserSecretsId
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+## Rider
+.idea/
+*.sln.iml
+
+## Built results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Re]leasePublic/
+x64/
+x86/
+bld/
+[Bb]in/
+[Ob]ject/
+
+## Docker
+.dockerignore
+
+## Rider and WebStorm
+.idea/
+
+## Local AppSettings / Secrets (Se criar arquivos de configuração locais com senhas)
+*.local.json
+/Ecommerce.API/appsettings.Development.json
+
+## Mac OS store files
+.DS_Store
+
+## Log files
+*.log
+
+## Package manager formats
+*.nuget.props
+*.nuget.targets
